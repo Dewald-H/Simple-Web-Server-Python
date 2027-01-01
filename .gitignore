@@ -1,0 +1,10 @@
+# Virtual environment
+.venv
+
+# OpenCode
+opencode.jsonc
+AGENTS.md
+.opencode/
+
+# Python bytecode / caches
+__pycache__/
